@@ -19,3 +19,14 @@ docker compose up -d
 ## Autor
 
 Miguel Ángel Castilla Bedoya
+
+## Checklist de Despliegue
+
+- [x] Requisitos instalados
+- [x] Código subido a GitHub
+- [x] Base de datos configurada
+- [x] Variables de entorno configuradas
+- [x] Pruebas realizadas
+- [x] Documentación actualizada
+- [x] Respaldo generado
+- [x] Despliegue completado
